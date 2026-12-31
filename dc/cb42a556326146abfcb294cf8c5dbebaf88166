@@ -1,0 +1,18 @@
+instancio-core/src/main/java/org/instancio/internal/ErrorHandler.java
+  h_b19c0ab0d49582 88-89
+instancio-tests/instancio-core-tests/src/test/java/org/instancio/internal/ErrorHandlerTest.java
+  h_b19c0ab0d49582 18-21,29-30,38,129-201
+website/docs/user-guide.md
+  h_b19c0ab0d49582 4456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dccb42a556326146abfcb294cf8c5dbebaf88166",
+  "prompts": {},
+  "humans": {
+    "h_b19c0ab0d49582": {
+      "author": "DevStudio <srvcdevstudio@inditex.com>"
+    }
+  }
+}
